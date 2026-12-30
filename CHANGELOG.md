@@ -1,5 +1,15 @@
 # Oathforge Dungeons
 
+## Beta 1.0.1 · Burial Chamber entrances
+
+- Fixed a Windows file path problem that could leave you outside a Burial Chamber and stop other entrances from responding for the rest of the session.
+- You can retry an interrupted first visit when the mod confirms the original entrance and verifies that no dungeon progress was saved there. Existing expeditions keep their progress.
+- Looking at a chamber in god or ghost mode no longer disables entrances for the session. Turn those modes off to enter.
+
+Thanks to the player who [reported the issue](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/1) and tested with Dungeons alone. We reproduced the problem with and without More World Locations. The fix completed 51 round trips at 35 distinct entrance locations across two world seeds in Windows single-player tests.
+
+**Before updating**, close the game and back up your character, world and `BepInEx/config/OathforgeDungeons/` folder together. Keep that backup if you need to roll back. Beta 1.0 cannot read the shorter filenames used on long paths.
+
 ## Beta 1.0
 
 The first public beta remakes the Black Forest’s Burial Chambers.
