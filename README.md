@@ -5,7 +5,7 @@
 <h1 align="center">Oathforge Dungeons · Beta 1.0</h1>
 
 <p align="center">
-  <strong>Valheim · Black Forest · Single-player</strong><br><br>
+  <strong>Valheim · Black Forest · Tested in single-player</strong><br><br>
   <a href="CHANGELOG.md">What’s new</a> ·
   <a href="#compatibility">Compatibility</a> ·
   <a href="https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=bug_report.md">Report a bug</a> ·
@@ -40,7 +40,7 @@ I built Oathforge Dungeons to get that first feeling back. Now a torch across th
 
 ## Compatibility
 
-**Beta 1.0 is for single-player on Windows.** Leave **Start Server** unchecked. Multiplayer and dedicated servers are outside this release.
+**Multiplayer may work with the mod installed, but we haven’t tested Beta 1.0 in multiplayer.** The remade dungeons activate only in single-player. To explore them, leave **Start Server** unchecked when you load your world. We tested solo play on Windows.
 
 | Mod | How it works |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ## Beta 1.0
 
-The first public single-player beta remakes the Black Forest’s Burial Chambers.
+The first public beta remakes the Black Forest’s Burial Chambers.
 
 - Explore themed tombs from Small to Massive, with multi-level routes, new scenery, moving gates and ambient sound.
 - Reveal floor maps as you go, place markers and find protected stops on longer expeditions.
@@ -13,4 +13,6 @@ The first public single-player beta remakes the Black Forest’s Burial Chambers
 - Adjust dungeon size, enemies, treasure and renewal timing in the BepInEx configuration.
 
 **Beta notes**  
-Play solo with Start Server off. Back up your saves and dungeon records together. Empty safe-room storage before renewal. Entry hitches, frame drops and other bugs are possible. Please [report issues or request mod support](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new/choose).
+Multiplayer may work with the mod installed, but we haven’t tested Beta 1.0 in multiplayer. The remade dungeons activate only in single-player with **Start Server** off.
+
+Back up your saves and dungeon records together. Empty safe-room storage before renewal. Entry hitches, frame drops and other bugs are possible. Please [report issues or request mod support](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new/choose).
