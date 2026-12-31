@@ -2,10 +2,10 @@
   <img src="icon.png" width="128" height="128" alt="A skull with blue fire in its eyes above a torchlit barrow">
 </p>
 
-<h1 align="center">Oathforge Dungeons · Beta 1.0.1</h1>
+<h1 align="center">Oathforge Dungeons · Beta 1.0.2</h1>
 
 <p align="center">
-  <strong>Valheim · Black Forest · Tested in single-player</strong><br><br>
+  <strong>Valheim · Black Forest · Solo and experimental co-op</strong><br><br>
   <a href="https://thunderstore.io/c/valheim/p/OathBrothers/Oathforge_Dungeons/">Thunderstore</a> ·
   <a href="CHANGELOG.md">What’s new</a> ·
   <a href="#compatibility">Compatibility</a> ·
@@ -14,7 +14,7 @@
 </p>
 
 <!-- player-guide -->
-> **Beta 1.0.1 fixes a Burial Chamber entrance bug on Windows.** If a door showed an entry prompt but left you outside, try that same door again after updating. You can keep your world. [Read the update instructions](#updating-from-beta-10) before you install.
+> **Multiplayer is experimental and has not been tested live yet.** Beta 1.0.2 includes solo and co-op in one plugin. Install the same version on the host and every guest. If you used the two-file hotfix, [remove the old companion when updating](#updating-to-beta-102).
 
 ## Black Forest Burial Chambers, remade
 
@@ -26,8 +26,8 @@ I built Oathforge Dungeons to get that first feeling back. Now a torch across th
 
 | Valheim · Original Burial Chambers | Oathforge · The Drowned Stair |
 | --- | --- |
-| ![A skeleton on watch beside yellow mushrooms in a low stone chamber](images/burial-chamber.jpg) | ![A flooded burial hall with a wooden crossing high above a sarcophagus](images/drowned-stair.jpg) |
-| ![A torch marking a bend in a narrow stone corridor](images/stone-corridor.jpg) | ![A Viking crossing the timber bridge with a floor map in the corner](images/timber-crossing.jpg) |
+| ![A skeleton on watch beside yellow mushrooms in a low stone chamber](https://raw.githubusercontent.com/valoathbrothers/Oathforge-Dungeons/main/images/burial-chamber.jpg) | ![A flooded burial hall with a wooden crossing high above a sarcophagus](https://raw.githubusercontent.com/valoathbrothers/Oathforge-Dungeons/main/images/drowned-stair.jpg) |
+| ![A torch marking a bend in a narrow stone corridor](https://raw.githubusercontent.com/valoathbrothers/Oathforge-Dungeons/main/images/stone-corridor.jpg) | ![A Viking crossing the timber bridge with a floor map in the corner](https://raw.githubusercontent.com/valoathbrothers/Oathforge-Dungeons/main/images/timber-crossing.jpg) |
 
 *In-game screenshots from separate chambers. The right column shows development builds. Your route will vary.*
 
@@ -41,11 +41,27 @@ I built Oathforge Dungeons to get that first feeling back. Now a torch across th
 
 > **Empty safe-room storage before the dungeon renews.** Anything you leave in those chests is permanently lost when the layout changes.
 
-## Updating from Beta 1.0
+## Exploring with friends
 
-1. Close Valheim. Back up your character, world and the entire `BepInEx/config/OathforgeDungeons/` folder together. The folder is in your mod profile and holds your dungeon progress.
-2. Update Oathforge Dungeons in that profile. Keep your usual world location mods in place and make sure only one copy of `OathforgeDungeons.dll` is installed.
-3. Load the same world with **Start Server** unchecked and try the original entrance. If the first visit was interrupted before a dungeon was saved, the mod checks the doorway’s identity before letting you retry.
+Install Beta 1.0.2 on the host and every guest. The host checks **Start Server** and invites friends. Wait for everyone to finish joining, then approach a Black Forest Burial Chamber. Use the key shown at the entrance. If the doorway keeps waiting for matching versions, check that everyone has exactly one copy of the same build.
+
+The party shares the route, enemies, guardian, loot and safe-room supplies. Take only your share. Empty the guardian vault and retrieve stored items before renewal. Shared expeditions wait for a cleared vault, no occupants, no outstanding graves and no unresolved transfers. By default the next expedition becomes available after two dawns.
+
+**Solo and hosted progress are separate, even in the same world.** Leave **Start Server** checked to continue a hosted expedition alone. Uncheck it to resume your solo expeditions. A first hosted visit can look different from a solo visit at the same door. Your solo safe-room supplies stay in solo play.
+
+So far, we’ve tested co-op only offline with simulated players. Back up your world and characters and try a copied world first. Equipment, chest displays and some interactions can differ from solo play. If a transfer stalls, reconnect with the same character and profile. Keep the receipts and avoid repeated withdrawals.
+
+## Updating to Beta 1.0.2
+
+1. Finish item transfers, recover graves and return to the surface before switching modes or updating. Save, log out and close Valheim. Back up characters, the world and each player's BepInEx configuration together.
+2. If you used the separate hotfix, disable **OathforgeDungeons.Hosted** in Thunderstore or remove only `OathforgeDungeons.Hosted.dll` from each profile. Update the main mod to **Oathforge_Dungeons 1.0.2**. Keep one copy of `OathforgeDungeons.dll`. Preserve the config folders and your usual world location mods.
+3. Resume in the same mode. Your solo records stay in `BepInEx/config/OathforgeDungeons/`. The host keeps shared records in `OathforgeDungeonsParty/`. Each player keeps their own `OathforgeDungeonsIntents/` in the same config directory. Never merge or delete those folders to reset a transfer.
+
+**Old companion warning**
+
+> Co-op extension disabled. This test requires the original Oathforge Dungeons 1.0.1 DLL.
+
+If you see this warning, close Valheim, disable the separate **OathforgeDungeons.Hosted** entry and restart with **Oathforge_Dungeons 1.0.2** enabled. The host and every guest should see `Loading [Oathforge Dungeons 1.0.2]` in the BepInEx log without a second entry for `Oathforge Dungeons Co-op 1.0.1`.
 
 **Going back to Beta 1.0?** Restore the old mod and all three parts of your backup together. Beta 1.0 cannot read the shorter filenames that this update uses on long Windows paths.
 
@@ -53,7 +69,7 @@ If the door still won’t open, keep your dungeon files intact. Very long profil
 
 ## Compatibility
 
-**Multiplayer may work with the mod installed, but remains untested.** The remade dungeons activate only in single-player. To explore them, leave **Start Server** unchecked when you load your world. We tested solo play on Windows.
+The optional equipment list below describes solo play. Keep gameplay mods and versions aligned across the party. Support for individual multiplayer mod combinations is still being tested.
 
 | Mod | How it works |
 | --- | --- |
@@ -73,9 +89,9 @@ Find [Oathforge Dungeons on Thunderstore](https://thunderstore.io/c/valheim/p/Oa
 
 1. Back up your character and world. Try the beta on a separate save first. A new mod profile alone still shares Valheim saves.
 2. Install **BepInExPack Valheim** and **Oathforge Dungeons** in the same profile. For a manual install, copy the package’s `BepInEx/plugins/OathforgeDungeons` folder into `BepInEx/plugins`. Keep only one copy of the DLL.
-3. Start a solo world and find a Black Forest Burial Chamber. Use the key shown at the entrance. Open your usual map underground to see the floors you’ve explored. Combat continues while the map is open.
+3. Start solo or [invite friends](#exploring-with-friends). Find a Black Forest Burial Chamber and use the key shown at the entrance. Open your usual map underground to see the floors you’ve explored. Combat continues while the map is open.
 
-The settings file is `BepInEx/config/oathforge.dungeons.cfg`. Close the game before editing it. You can adjust size weights, difficulty, treasure and the wait between expeditions. Back up the entire `BepInEx/config/OathforgeDungeons/` folder alongside your saves. Return to the surface and recover your gear and graves before removing the mod.
+The main settings file is `BepInEx/config/oathforge.dungeons.cfg`. If you used the co-op hotfix and still have `oathforge.dungeons.hosted.cfg`, hosted play continues to use those settings. Close the game before editing either file. You can adjust size weights, difficulty, treasure and the wait between expeditions.
 
 ## Still in beta
 
@@ -89,7 +105,7 @@ The solo adventure is playable from entrance to vault. Expect occasional bugs, a
 - Improve entry times, frame pacing and how enemies move through tight spaces.
 - Add more room layouts, environmental details, secrets and equipment integrations.
 - Give the guardians and their followers original models and new ways to fight.
-- Bring friends into the same dungeon once shared progress and recovery are ready.
+- Test more multiplayer setups and bring solo and co-op features closer together.
 - **Reach every biome in Valheim**, with architecture, dangers and rewards that belong in each one.
 
 *Oathforge Dungeons is a free, unofficial Valheim mod by OathBrothers. Iron Gate is unaffiliated with this project.*

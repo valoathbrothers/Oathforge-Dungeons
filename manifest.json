@@ -1,8 +1,8 @@
 {
   "name": "Oathforge_Dungeons",
-  "version_number": "1.0.1",
+  "version_number": "1.0.2",
   "website_url": "https://github.com/valoathbrothers/Oathforge-Dungeons",
-  "description": "Beta 1.0.1 | Black Forest Burial Chambers, remade. Chart flooded halls and face the vault guardian. Fixes blocked entrances on long Windows paths. Remade dungeons activate only in single-player. Multiplayer is untested.",
+  "description": "Beta 1.0.2 | Multiplayer is experimental and has not been tested live yet. Explore remade Black Forest Burial Chambers alone or with friends. Face the guardian and share the vault. Everyone needs the same version.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360"
   ]

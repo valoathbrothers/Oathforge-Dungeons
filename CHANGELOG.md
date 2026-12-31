@@ -1,5 +1,14 @@
 # Oathforge Dungeons
 
+## Beta 1.0.2 · Explore together
+
+**Multiplayer is experimental and has not been tested live yet.** Back up your world, characters and BepInEx configuration before updating.
+
+- Added experimental co-op to the main plugin. Install the same version for the host and every guest. Check **Start Server** to host, then invite your party.
+- Removed the need for a separate hosted plugin. **Remove the old `OathforgeDungeons.Hosted.dll` when upgrading** and keep one copy of the new `OathforgeDungeons.dll`.
+- Preserved the 1.0.1 solo entrance fixes and the previous hotfix’s separate hosted saves, transaction records and settings. Continue in the same mode to resume the same expeditions.
+- Verified solo refuge storage and recovery of a pending shared vault claim in offline tests with simulated players.
+
 ## Beta 1.0.1 · Burial Chamber entrances
 
 - Fixed a Windows file path problem that could leave you outside a Burial Chamber and stop other entrances from responding for the rest of the session.
