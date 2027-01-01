@@ -1,5 +1,32 @@
 # Oathforge Dungeons
 
+## Beta 1.5 · The Forgotten Ways
+
+**Multiplayer is experimental.** A single guest has fought and looted on a local dedicated server. Simultaneous play with a host and friend remains untested. Install **1.5.0** on every machine and keep only one copy of `OathforgeDungeons.dll`.
+
+### Explore
+
+- Added a dungeon journal, hidden rooms, environmental stories, theme-specific events and a reason to look twice at a chest.
+- Gave the three burial traditions distinct architecture, furnishings and puzzles. Follow clues through the hall to find the reward.
+- Added 12 world-bound relics in three grades. Attune them from the inventory to carry their effects above ground. Later expeditions improve the odds of a rare find.
+
+### Fight and loot
+
+- Improved guard pursuit, patrols, ambushes and specialist roles. Guardians now fight in larger arenas with magic and recurring waves of helpers.
+- Connected trap controls to visible hazards, made ordinary finds easier to pick up and improved chest audio. Loose equipment warns you before you accept its curse.
+- Expanded optional equipment support including Wizardry. Vanilla equipment remains available without extra gear mods.
+
+### Continue your expedition
+
+- One world now keeps one expedition per entrance whether you play alone or host. Personal relics, pins and private storage retain their owners.
+- Improved recognition of existing Burial Chambers and return paths. Doors nobody has entered can draw a new theme when future updates expand the selection.
+- Added awakening notices after the two-dawn wait. The fourth victory is permanent.
+- Spread more entry work across frames and reduced repeated setup. Some stutters and frame drops remain, especially in large modpacks.
+
+### Before updating
+
+Back up the world, characters and each player's `BepInEx/config` together. Disable the old standalone Hosted companion if present. Keep your previous dungeon folders and modded item providers. If two old histories exist, the world owner chooses which to continue. Installing the update preserves an ongoing expedition. **Temporary refuge storage is still lost on the next normal renewal.**
+
 ## Beta 1.0.2 · Explore together
 
 **Multiplayer is experimental and has not been tested live yet.** Back up your world, characters and BepInEx configuration before updating.

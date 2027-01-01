@@ -1,8 +1,8 @@
 {
   "name": "Oathforge_Dungeons",
-  "version_number": "1.0.2",
+  "version_number": "1.5.0",
   "website_url": "https://github.com/valoathbrothers/Oathforge-Dungeons",
-  "description": "Beta 1.0.2 | Multiplayer is experimental and has not been tested live yet. Explore remade Black Forest Burial Chambers alone or with friends. Face the guardian and share the vault. Everyone needs the same version.",
+  "description": "Beta 1.5 | The Forgotten Ways. Explore remade Black Forest Burial Chambers, uncover hidden rooms, attune relics and challenge new guardian tactics. One expedition for solo and co-op. Multiplayer is experimental.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360"
   ]

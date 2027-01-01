@@ -2,7 +2,7 @@
   <img src="icon.png" width="128" height="128" alt="A skull with blue fire in its eyes above a torchlit barrow">
 </p>
 
-<h1 align="center">Oathforge Dungeons · Beta 1.0.2</h1>
+<h1 align="center">Oathforge Dungeons · Beta 1.5</h1>
 
 <p align="center">
   <strong>Valheim · Black Forest · Solo and experimental co-op</strong><br><br>
@@ -14,15 +14,16 @@
 </p>
 
 <!-- player-guide -->
-> **Multiplayer is experimental and has not been tested live yet.** Beta 1.0.2 includes solo and co-op in one plugin. Install the same version on the host and every guest. If you used the two-file hotfix, [remove the old companion when updating](#updating-to-beta-102).
+> **Beta 1.5 · The Forgotten Ways**  
+> **Multiplayer is experimental.** A single guest has fought and looted on a local dedicated server. Two people playing together through **Start Server** have not been tested. Back up your world, characters and BepInEx configuration [before updating](#updating-to-beta-15).
 
 ## Black Forest Burial Chambers, remade
 
 **You came for Surtling cores. Did you pack enough food for a second floor?**
 
-I loved the first few seconds inside a Burial Chamber. The light dropped away, bones rattled behind a door, and I had no idea what was waiting for me. A few chambers later, I knew the routine. Check the short corridors, grab the cores, head home.
+I loved the first few seconds inside a Burial Chamber. The light dropped away, bones rattled behind a door, and I had no idea what was waiting for me. A few chambers later I knew the routine. Check the short corridors, grab the cores, head home.
 
-I built Oathforge Dungeons to get that first feeling back. Now a torch across the water might be marking a path you can only reach from above. And when you hear bones rattling, look up.
+I built Oathforge Dungeons to get that first feeling back. Now the torch across the water might mark a passage you can only reach from above. And when you hear bones rattling, look up.
 
 | Valheim · Original Burial Chambers | Oathforge · The Drowned Stair |
 | --- | --- |
@@ -31,81 +32,72 @@ I built Oathforge Dungeons to get that first feeling back. Now a torch across th
 
 *In-game screenshots from separate chambers. The right column shows development builds. Your route will vary.*
 
-## What lies below
+## What’s new in The Forgotten Ways
 
-- **Every entrance has a history.** Some halls still feel like the Black Forest you know. Others are darker, flooded or downright unsettling. A small tomb might be a quick detour. A massive one is worth packing for.
-- **Make your own way back.** Uncover the floor map as you explore, mark a fork you want to revisit and switch between discovered floors. On longer routes, watch for a safe room with a fire, temporary storage and a repair bench.
-- **Look beyond the chests.** Check shelves and corners, read what the dead left behind and keep an eye on the floor. Some treasures come with a choice. Take a moment before you say yes.
-- **Fight for the vault.** Armed patrols, traps and a guardian stand between you and the best rewards. Each expedition has its own guardian fight. Long routes offer a shortcut home once you win.
-- **Come back after two dawns.** Leave mid-expedition and the route stays put. After each of the first three victories, the same theme returns with a fresh layout, a new size roll, tougher enemies and better loot. The fourth victory clears that entrance for good.
+| Where you wake the dead | What to look for |
+| --- | --- |
+| **The Oarsmith’s Wake** | Count the oars beside the funeral boat. Someone left a place for a missing member of the crew. |
+| **The Drowned Stair** | Hanging graves and high-water marks tell a story. Look closely before you trust the crossing. |
+| **The Unsealed Watch** | A row of sentries faces a gap in the memorial. The missing name matters. |
 
-> **Empty safe-room storage before the dungeon renews.** Anything you leave in those chests is permanently lost when the layout changes.
+Each tradition has its own architecture, puzzle and events. Follow clues into hidden rooms, look for loot on shelves and listen for patrols. Some chests have more than treasure inside. Loose equipment sparkles for a reason. Read the warning before you take it.
+
+- **Keep a relic from the depths.** Collect 12 relics in Common, Rare and Legendary grades. A better find upgrades your best copy. Open the **Relics** tab in your inventory and attune one while sheltered and out of combat. Find four distinct relics to open a second slot and eight for a third. Their bonuses travel above ground with that Viking in the same world.
+- **Plan your way back.** Use your normal map underground to uncover floors and set personal pins. Check the dungeon journal for your discoveries. On longer expeditions, look for a refuge with a fire, temporary storage and a repair bench. The bench only repairs gear.
+- **Watch the approach.** Patrols pursue, guards raise alarms and specialists fight at range. Trace a trap to its control before stepping onto a plate. Beyond the mist, the guardian has a larger arena, magic and waves of reinforcements.
+- **Claim the vault.** Win the fight and collect the vault loot. Long routes have a shortcut back to the entrance. Leave an unfinished dungeon and the route stays put.
+
+## Returning after a victory
+
+The first three victories each unlock another expedition after **two world dawns** by default. Watch for the awakening notice. The theme stays, the route changes, the size can change and the defenders get tougher. Later visits offer better rewards. **The fourth victory clears that entrance for good.**
+
+Renewal waits for an empty guardian vault, everyone to leave, outstanding graves to be recovered and pending item transfers to settle.
+
+> **Empty the refuge chest before renewal.** Anything left in temporary storage is lost when the new layout takes over. Installing this update does not count as a renewal.
+
+## Updating to Beta 1.5
+
+1. Finish pending item transfers and return to the surface. **Recover any grave in an old solo dungeon using the previous version first.** That visit cannot be converted while its grave is outstanding. Save and close Valheim. Back up your world, characters and the matching `BepInEx/config` folders together, including each player’s local configuration. A different mod profile can still share Valheim saves.
+2. Install **Oathforge_Dungeons 1.5.0**. Keep one `OathforgeDungeons.dll` per installation. Remove the old standalone `OathforgeDungeons.Hosted.dll` if you used the hotfix. Keep your existing configuration, world location mods and item providers.
+3. Return as the original Viking. An unfinished visit keeps its layout, remaining loot and stored supplies. Try a fresh chamber or wait for a normal renewal to see all the new features.
+4. If you played both solo and hosted at the same door on an older version, the world owner may need to **choose which expedition to continue**. Read both summaries. Cancel if neither looks right. The other history stays on disk for recovery.
+5. A previous solo visit with stored supplies or a Viking still inside can also require confirmation. **Resolve any owner prompt as the original Viking in solo or player-hosted play first.** A dedicated server cannot answer it. If moving to a server, bring the world and its matching dungeon configuration together.
+
+Keep the old `OathforgeDungeons`, `OathforgeDungeonsParty` and `OathforgeDungeonsIntents` folders alongside the new `OFDWorld` and `OFDBooks` data under `BepInEx/config`. Never merge or delete these files to reset a transfer. If a reward is unavailable, restore its item mod and retry with the same Viking and profile. To roll back, restore the previous mod, world, characters and matching configuration together.
 
 ## Exploring with friends
 
-Install Beta 1.0.2 on the host and every guest. The host checks **Start Server** and invites friends. Wait for everyone to finish joining, then approach a Black Forest Burial Chamber. Use the key shown at the entrance. If the doorway keeps waiting for matching versions, check that everyone has exactly one copy of the same build.
+Install the same build on the host, every guest and any dedicated server. Match your gameplay mods. Check **Start Server** to host and invite friends. For solo play, leave it unchecked. Approach a Black Forest Burial Chamber and use the key displayed at its entrance.
 
-The party shares the route, enemies, guardian, loot and safe-room supplies. Take only your share. Empty the guardian vault and retrieve stored items before renewal. Shared expeditions wait for a cleared vault, no occupants, no outstanding graves and no unresolved transfers. By default the next expedition becomes available after two dawns.
+The world now keeps **one expedition per entrance** across solo and hosted play. A friend can finish a puzzle you started. The party shares the route, enemies, guardian, remaining loot and new refuge storage. An imported solo refuge with supplies stays private for that expedition. Personal pins, map exploration and relics stay with their owner. If a withdrawal stalls, reconnect once with the same character and check your inventory before trying again.
 
-**Solo and hosted progress are separate, even in the same world.** Leave **Start Server** checked to continue a hosted expedition alone. Uncheck it to resume your solo expeditions. A first hosted visit can look different from a solo visit at the same door. Your solo safe-room supplies stay in solo play.
-
-So far, we’ve tested co-op only offline with simulated players. Back up your world and characters and try a copied world first. Equipment, chest displays and some interactions can differ from solo play. If a transfer stalls, reconnect with the same character and profile. Keep the receipts and avoid repeated withdrawals.
-
-## Updating to Beta 1.0.2
-
-1. Finish item transfers, recover graves and return to the surface before switching modes or updating. Save, log out and close Valheim. Back up characters, the world and each player's BepInEx configuration together.
-2. If you used the separate hotfix, disable **OathforgeDungeons.Hosted** in Thunderstore or remove only `OathforgeDungeons.Hosted.dll` from each profile. Update the main mod to **Oathforge_Dungeons 1.0.2**. Keep one copy of `OathforgeDungeons.dll`. Preserve the config folders and your usual world location mods.
-3. Resume in the same mode. Your solo records stay in `BepInEx/config/OathforgeDungeons/`. The host keeps shared records in `OathforgeDungeonsParty/`. Each player keeps their own `OathforgeDungeonsIntents/` in the same config directory. Never merge or delete those folders to reset a transfer.
-
-**Old companion warning**
-
-> Co-op extension disabled. This test requires the original Oathforge Dungeons 1.0.1 DLL.
-
-If you see this warning, close Valheim, disable the separate **OathforgeDungeons.Hosted** entry and restart with **Oathforge_Dungeons 1.0.2** enabled. The host and every guest should see `Loading [Oathforge Dungeons 1.0.2]` in the BepInEx log without a second entry for `Oathforge Dungeons Co-op 1.0.1`.
-
-**Going back to Beta 1.0?** Restore the old mod and all three parts of your backup together. Beta 1.0 cannot read the shorter filenames that this update uses on long Windows paths.
-
-If the door still won’t open, keep your dungeon files intact. Very long profile paths can still cause trouble. [Report the issue](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=bug_report.md) with what you saw at the entrance. If `BepInEx/LogOutput.log` contains `Forest contact stopped`, include the first occurrence and the next few lines. Remove personal paths and IDs before posting.
+An entrance you have only spotted can draw a new theme when a future update expands the selection. As soon as anyone enters successfully, that theme belongs to the site for the rest of the world’s history.
 
 ## Compatibility
-
-The optional equipment list below describes solo play. Keep gameplay mods and versions aligned across the party. Support for individual multiplayer mod combinations is still being tested.
 
 | Mod | How it works |
 | --- | --- |
 | [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/) | The only required mod. You can play with vanilla equipment. |
 | [Oathforge Performance](https://thunderstore.io/c/valheim/p/OathBrothers/Oathforge_Performance/) and [Oathforge Startup](https://thunderstore.io/c/valheim/p/OathBrothers/Oathforge_Startup/) | Recommended together for smoother play and shorter startup times, especially in large modpacks. Results vary by setup. |
 | [Epic Loot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/) | Optional enchantments and rarity previews for eligible gear. |
-| More World Locations AIO | Black Forest Burial Chambers opened in our solo tests with version 5.5.0 installed. This update covers Valheim’s three original entrance types. Dungeons added by other mods were outside the test. |
-| Warfare, Armory, Wizardry, ValheimArmory, SouthsilArmor, MagicPlugin and RtDLegends | The mod detects supported equipment automatically. Eligible items can appear in loot or on guards. |
+| More World Locations AIO | We entered all three original Burial Chamber entrance types in solo tests with version 5.5.0. Custom dungeons from other mods are outside that test. |
+| Warfare, Armory, Wizardry, ValheimArmory, SouthsilArmor, MagicPlugin and RtDLegends | Supported items are detected automatically. Eligibility varies by mod, recipe and progression. A missing provider can keep a saved reward sealed until you restore it. |
 
 Rewards stay within Black Forest progression. Your discoveries, installed versions and each mod’s settings affect what can turn up. A guard’s equipment stays with the guard.
 
 **Avoid combining this beta with Max Dungeon Rooms or other mods that replace, resize, regenerate or reset the same Burial Chambers.** Disable overlapping features before starting. These combinations are unsupported and may interfere with layouts or saved progress.
 
-## Before you set out
+## Installation and feedback
 
-Find [Oathforge Dungeons on Thunderstore](https://thunderstore.io/c/valheim/p/OathBrothers/Oathforge_Dungeons/). The [GitHub page](https://github.com/valoathbrothers/Oathforge-Dungeons) hosts the field guide, [changelog](https://github.com/valoathbrothers/Oathforge-Dungeons/blob/main/CHANGELOG.md) and issue tracker.
+Use [Thunderstore](https://thunderstore.io/c/valheim/p/OathBrothers/Oathforge_Dungeons/) or copy the package’s `BepInEx/plugins/OathforgeDungeons` folder into your profile’s `BepInEx/plugins` directory. The log should show `Loading [Oathforge Dungeons 1.5.0]` once. [Read the changelog](https://github.com/valoathbrothers/Oathforge-Dungeons/blob/main/CHANGELOG.md).
 
-1. Back up your character and world. Try the beta on a separate save first. A new mod profile alone still shares Valheim saves.
-2. Install **BepInExPack Valheim** and **Oathforge Dungeons** in the same profile. For a manual install, copy the package’s `BepInEx/plugins/OathforgeDungeons` folder into `BepInEx/plugins`. Keep only one copy of the DLL.
-3. Start solo or [invite friends](#exploring-with-friends). Find a Black Forest Burial Chamber and use the key shown at the entrance. Open your usual map underground to see the floors you’ve explored. Combat continues while the map is open.
+**This is a beta.** Entry can hitch and busy halls can cost frames, particularly with large modpacks. Try a copied world first. I’ll keep improving performance, compatibility and combat as reports come in.
 
-The main settings file is `BepInEx/config/oathforge.dungeons.cfg`. If you used the co-op hotfix and still have `oathforge.dungeons.hosted.cfg`, hosted play continues to use those settings. Close the game before editing either file. You can adjust size weights, difficulty, treasure and the wait between expeditions.
-
-## Still in beta
-
-The solo adventure is playable from entrance to vault. Expect occasional bugs, a hitch on entry or frame drops in busy halls. I’ll keep updating the beta frequently as reports come in.
-
-- **[Report a bug](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=bug_report.md)** or leave a comment on an [existing issue](https://github.com/valoathbrothers/Oathforge-Dungeons/issues). Tell me what happened, which chamber you were in and what you did just before it happened.
-- **[Request compatibility](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=mod_request.md)** with a link to the mod you’d like to see supported. Tell me what you’d love to find down there and I’ll take a look.
+- [Report a bug](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=bug_report.md) or comment on an [existing issue](https://github.com/valoathbrothers/Oathforge-Dungeons/issues). Include your versions, whether you played solo, hosted or joined, the chamber and what happened. Remove personal paths, player IDs and server details from any log excerpt.
+- [Request mod support](https://github.com/valoathbrothers/Oathforge-Dungeons/issues/new?template=mod_request.md) with a link to the mod and what you’d like to find underground.
 
 ## What’s next
 
-- Improve entry times, frame pacing and how enemies move through tight spaces.
-- Add more room layouts, environmental details, secrets and equipment integrations.
-- Give the guardians and their followers original models and new ways to fight.
-- Test more multiplayer setups and bring solo and co-op features closer together.
-- **Reach every biome in Valheim**, with architecture, dangers and rewards that belong in each one.
+The next Black Forest update will focus on more distinct room designs, two new skeleton traditions and two Greydwarf dungeons with their own entrances. I also want to give guardians original character models and bring dungeons to **every biome in Valheim**, each with its own architecture, dangers and rewards.
 
 *Oathforge Dungeons is a free, unofficial Valheim mod by OathBrothers. Iron Gate is unaffiliated with this project.*
