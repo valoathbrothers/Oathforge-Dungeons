@@ -1,5 +1,16 @@
 # Oathforge Dungeons
 
+## Beta 2.1 · Shelters and repairs
+
+**Multiplayer is experimental.** Beta 2.1 was tested in solo play. Use 2.1.0 on every machine and [back up your saves and configuration](UPGRADING.md) before updating.
+
+- **Linked storage.** All shelters and the preparation room in one expedition share a chest. Supplies from older saves appear together. The default is 48 slots.
+- **Easier transfers.** See both inventories, drag items across, split stacks, or use **Deposit All** and **Take All**. Bulk deposits skip worn gear. Withdrawals respect carry weight, backpack space and reserved equipment slots.
+- **Equipment recovery.** Compatible modded items keep their maker, condition and enchantments. When a dungeon renews, collect remaining gear from your personal chest inside that entrance. Ordinary supplies expire on renewal. Updating alone does not clear storage.
+- **Repair All.** Mend eligible equipped and carried gear together, or repair just the selected item. The bench remains repair-only.
+
+[See the new chest and bench](README.md#new-in-21--one-chest-across-floors) · [Preview Beta 2.5](README.md#a-first-look-at-beta-25)
+
 ## Beta 2.0 · Seven ways into the Black Forest
 
 **Multiplayer is experimental.** A single guest fought, looted and reconnected on a local dedicated server. Simultaneous host-and-friend play through Start Server remains untested. Use **2.0.0** everywhere.
@@ -18,7 +29,7 @@
 
 ### Before you update
 
-Back up the world, characters and matching `BepInEx/config` folders together. Keep your existing world, structure and equipment mods installed. Recover any grave in an old solo dungeon before upgrading. Follow the [upgrade guide](https://github.com/valoathbrothers/Oathforge-Dungeons#updating-to-beta-20) if moving from a split solo and hosted version.
+Back up the world, characters and matching `BepInEx/config` folders together. Keep your existing world, structure and equipment mods installed. Recover any grave in an old solo dungeon before upgrading. Follow the [upgrade guide](https://github.com/valoathbrothers/Oathforge-Dungeons/blob/4ad0a7fd867f7cb87f336bd969393ad3139d32d3/README.md#updating-to-beta-20) if moving from a split solo and hosted version.
 
 Entered dungeons keep their saved layout and supplies. An unentered burial site can draw a new theme. Empty temporary refuge storage before the next normal renewal. Installing the update does not renew a dungeon.
 

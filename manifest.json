@@ -1,8 +1,8 @@
 {
   "name": "Oathforge_Dungeons",
-  "version_number": "2.0.0",
+  "version_number": "2.1.0",
   "website_url": "https://github.com/valoathbrothers/Oathforge-Dungeons",
-  "description": "Beta 2.0 | Five Burial Chamber themes, two Greydwarf dens and 28 relics to hunt in the Black Forest. Multiplayer is experimental. Peek inside for a first look at Yrsa, the boss in development for Beta 2.5.",
+  "description": "Explore five Burial Chamber themes and two Greydwarf dens. Beta 2.1 adds linked shelter chests, gear recovery and Repair All. Multiplayer is experimental.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360"
   ]
