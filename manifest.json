@@ -1,8 +1,8 @@
 {
   "name": "Oathforge_Dungeons",
-  "version_number": "1.5.0",
+  "version_number": "2.0.0",
   "website_url": "https://github.com/valoathbrothers/Oathforge-Dungeons",
-  "description": "Beta 1.5 | The Forgotten Ways. Explore remade Black Forest Burial Chambers, uncover hidden rooms, attune relics and challenge new guardian tactics. One expedition for solo and co-op. Multiplayer is experimental.",
+  "description": "Beta 2.0 | Five Burial Chamber themes, two Greydwarf dens and 28 relics to hunt in the Black Forest. Multiplayer is experimental. Peek inside for a first look at Yrsa, the boss in development for Beta 2.5.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360"
   ]

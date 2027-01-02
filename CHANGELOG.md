@@ -1,5 +1,31 @@
 # Oathforge Dungeons
 
+## Beta 2.0 · Seven ways into the Black Forest
+
+**Multiplayer is experimental.** A single guest fought, looted and reconnected on a local dedicated server. Simultaneous host-and-friend play through Start Server remains untested. Use **2.0.0** everywhere.
+
+### Four new dungeons
+
+- Two new Burial Chamber themes join the original three. Explore a family grave beneath the roots in **Rootbound Cairn** and face the scales in **Bronze Tribunal**.
+- Two Greydwarf dens have their own entrances. Look for amber in a split tree at **Resinheart Hollow** or follow an answering knock into **Hushstone Warren**.
+- The host can search suitable clearings on previously explored land. Disable **Greydwarf entrances → Survey explored forest** before loading to restrict new searches to fresh terrain. Existing entrances remain.
+
+### More to discover
+
+- All seven themes draw from 210 room and stair designs. The generator considers recent layouts when choosing a new route. The four size ranges are unchanged.
+- Added moving crossings, ladders, hidden mechanisms and inscriptions you can read while staying in control. New themes have their own puzzles, guardians, furnishings, motion and sounds.
+- Added 16 relics for 28 total. Collect four per theme and attune your favorites to carry their powers above ground in the same world.
+
+### Before you update
+
+Back up the world, characters and matching `BepInEx/config` folders together. Keep your existing world, structure and equipment mods installed. Recover any grave in an old solo dungeon before upgrading. Follow the [upgrade guide](https://github.com/valoathbrothers/Oathforge-Dungeons#updating-to-beta-20) if moving from a split solo and hosted version.
+
+Entered dungeons keep their saved layout and supplies. An unentered burial site can draw a new theme. Empty temporary refuge storage before the next normal renewal. Installing the update does not renew a dungeon.
+
+### In development for Beta 2.5
+
+[Meet Yrsa, Keeper of the Last Bell](https://github.com/valoathbrothers/Oathforge-Dungeons#a-first-look-at-beta-25). Her new fight in the Drowned Stair will bring a hooked chain, a bronze bell and an arena that changes at half health. The new encounter is a preview only in this release.
+
 ## Beta 1.5 · The Forgotten Ways
 
 **Multiplayer is experimental.** A single guest has fought and looted on a local dedicated server. Simultaneous play with a host and friend remains untested. Install **1.5.0** on every machine and keep only one copy of `OathforgeDungeons.dll`.
