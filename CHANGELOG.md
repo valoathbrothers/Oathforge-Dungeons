@@ -1,8 +1,17 @@
 # Oathforge Dungeons
 
+## Beta 2.1.1 · Return to older halls
+
+**Multiplayer is experimental.** This patch passed offline checks. Live testing is still pending. Install 2.1.1 on all machines and [back up your saves and configuration](UPGRADING.md) first.
+
+- Added a one-time [refresh choice](UPGRADING.md#refreshing-older-dungeons) for solo players and hosts when a major update applies to older dungeons. Routine patches skip the prompt.
+- Choosing **Yes** reopens completed halls at the next difficulty and grants one bonus visit to retired Tier IV halls. Active runs keep their route until cleared.
+- Refresh waits for everyone to leave, all transfers to settle, graves to be recovered and the vault and shelter to be emptied. Personal recovery gear stays available.
+- Added the [before-and-after comparison](README.md#back-into-the-black-forest) and [Yrsa teaser](README.md#a-first-look-at-beta-25) to the Thunderstore guide.
+
 ## Beta 2.1 · Shelters and repairs
 
-**Multiplayer is experimental.** Beta 2.1 was tested in solo play. Use 2.1.0 on every machine and [back up your saves and configuration](UPGRADING.md) before updating.
+**Multiplayer is experimental.** Beta 2.1 was tested in solo play.
 
 - **Linked storage.** All shelters and the preparation room in one expedition share a chest. Supplies from older saves appear together. The default is 48 slots.
 - **Easier transfers.** See both inventories, drag items across, split stacks, or use **Deposit All** and **Take All**. Bulk deposits skip worn gear. Withdrawals respect carry weight, backpack space and reserved equipment slots.

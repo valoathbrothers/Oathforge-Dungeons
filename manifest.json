@@ -1,8 +1,8 @@
 {
   "name": "Oathforge_Dungeons",
-  "version_number": "2.1.0",
+  "version_number": "2.1.1",
   "website_url": "https://github.com/valoathbrothers/Oathforge-Dungeons",
-  "description": "Explore five Burial Chamber themes and two Greydwarf dens. Beta 2.1 adds linked shelter chests, gear recovery and Repair All. Multiplayer is experimental.",
+  "description": "Explore five Burial Chamber themes and two Greydwarf dens. Beta 2.1.1 lets hosts reopen older halls after major dungeon updates. Includes linked storage and Repair All. Multiplayer is experimental.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360"
   ]
